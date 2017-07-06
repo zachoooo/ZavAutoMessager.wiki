@@ -4,6 +4,3 @@
 2. Place the ZavMessage.jar file in your plugins folder.
 3. Restart your server.
 4. Installation is done!
-
-# Configuration
-Visit our [[Configuration]] page here.
