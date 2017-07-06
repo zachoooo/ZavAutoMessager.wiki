@@ -1,5 +1,3 @@
-# Configuration
-
 1. Once you have followed the getting started instructions, there will be a folder in your plugins folder called "ZavMessage". Locate and open up that folder.
 2. Open config.yml in your preferred text editor.
 3. Enter in your own messages in the configuration.
