@@ -16,3 +16,23 @@ messagesinconsole | Set if you want messages to appear in console | true
 requireplayersonline | Set if you want messages to send only if a player is online | true
 dontrepeatrandommessages | Set to true if you don't want random messages to be repeated | true
 suppressconsoleads | Sets whether or not you will see ads for my donation links in the console of your server on startup | false
+
+## Message Configuration Explanation
+
+One of the awesome features of this plugin is that it is fully permissions compatible. Every message (Commands NOT Supported) can be assigned a permission node which can allow you to only display messages to certain users, groups, or worlds. Please note that all of these features are going to be dependent on your permissions setup.
+
+Any messages under the `default` list will not have permissions checked and will be displayed to all users on the server that do not have messages set to ignore. You are able to define any arbitrary permissions node which can then be assigned like this:
+
+```YAML
+messages:
+    default:
+    - 'This will be displayed to everyone.'
+    zavmessage.group.admins:
+    - 'Just give admins the above permission node and only they will see this message.'
+    zavmessage.world.nether:
+    - 'If your permissions supports multi-world. You can assign this permission to just people in the nether!'
+    zavmessage.user.bob:
+    - 'If you really want to, you can even send messages to just one specific person like this.'
+```
+
+Again, you will need to actually edit your permissions file for this to work. Those permissions nodes are just ones that I made up and you too can make up your own. They won't magically detect which group or world that a player is in. You will need to edit your permissions configuration to do that.
