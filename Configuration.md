@@ -11,7 +11,7 @@ delay | The amount of seconds in between the processing of each message in the l
 permissionsenabled | Should this plugin process permissions? Unless you only want specific players to receive specific messages you can just leave this as true. | false
 chatformat | This is the message format which is usually used for a prefix. "%msg" will be automatically replaced with the message in the list. | '[&6ZavMessage&f]: %msg'
 messageinrandomorder | Sets weather or not the messages will appear in a random order or in a regular order | false
-messages | Set the messages that will be displayed in the chat | List of chat messages
+messages | Set the messages that will be displayed in the chat | List of permission nodes with their corresponding chat messages
 messagesinconsole | Set if you want messages to appear in console | true
 requireplayersonline | Set if you want messages to send only if a player is online | true
 dontrepeatrandommessages | Set to true if you don't want random messages to be repeated | true
