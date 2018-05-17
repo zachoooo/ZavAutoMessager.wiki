@@ -15,3 +15,4 @@ messages | Set the messages that will be displayed in the chat | List of chat me
 messagesinconsole | Set if you want messages to appear in console | true
 requireplayersonline | Set if you want messages to send only if a player is online | true
 dontrepeatrandommessages | Set to true if you don't want random messages to be repeated | true
+suppressconsoleads | Sets whether or not you will see ads for my donation links in the console of your server on startup | false
